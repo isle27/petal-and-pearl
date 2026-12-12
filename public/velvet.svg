@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Velvet Frequency</title>
+  <defs>
+    <linearGradient id="satin" x2="0.85" y2="1">
+      <stop stop-color="#fff6cf"/>
+      <stop offset=".38" stop-color="#f29499"/>
+      <stop offset=".66" stop-color="#ffe1ae"/>
+      <stop offset="1" stop-color="#bd5067"/>
+    </linearGradient>
+  </defs>
+  <circle cx="28" cy="28" r="26" fill="url(#satin)" stroke="#60243a" stroke-width="3"/>
+  <path d="M28 28 6 20A24 24 0 0 1 16 8ZM28 28 49 16A24 24 0 0 1 52 27Z" fill="#fffbe2"/>
+  <path d="M28 28 17 49A24 24 0 0 1 8 41Z" fill="#caf3ea"/>
+  <circle cx="28" cy="28" r="7.5" fill="#60243a" stroke="#fff5d8" stroke-width="3"/>
+  <path d="M44 43V20L62 16V28L52 30V49C52 60 31 65 29 54 27 46 37 41 44 43Z" fill="#601635" stroke="#ffedd2" stroke-width="3" stroke-linejoin="round"/>
+</svg>
